@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Youtalk</title>
+    <meta charset="UTF-8" lang="ru" />
+    <link rel="stylesheet" href="../css/stylesheet.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  </head>
+
+  <body class="layout">
+    <header class="header">
+      <div class="header_container">
+        <div class="header__left_side">
+          <img class="header_logo" src="../images/logo.svg" alt="logo" />
+          <nav class="header_navigation">
+            <ul class="header_menu">
+              <li class="header_menu_li">
+                <a href="+" class="header_menu_item">О нас</a>
+              </li>
+              <li class="header_menu_li">
+                <a href="+" class="header_menu_item">Тарифы</a>
+              </li>
+              <li class="header_menu_li">
+                <a href="+" class="header_menu_item">Для бизнеса</a>
+              </li>
+              <li class="header_menu_li">
+                <a href="+" class="header_menu_item">Психологам</a>
+              </li>
+              <li class="header_menu_li">
+                <a href="+" class="header_menu_item">Сертификат</a>
+              </li>
+              <li class="header_menu_li">
+                <select name="select" id="list">
+                  <option value="">Материалы</option>
+                  <option value="">Тарифы</option>
+                  <option value="">Для бизнеса</option>
+                  <option value="">Психологам</option>
+                  <option value="">Сертификат</option>
+                  <option value="">FAQ</option>
+                  <option value="">О нас</option>
+                </select>
+              </li>
+              <li class="header_menu_niv">
+                <a href="+" class="header_menu_item">FAQ</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+        <div class="header__right_side">
+          <button class="header_btn">Подобрать психолога</button>
+        </div>
+        <button class="bugrer__menu">
+          <img src="../images/ButtonMenu.svg" />
+        </button>
+      </div>
+    </header>
+    <hr />
+    <main class="main">
+      <div class="main_container">
+        <nav class="main_navigation">
+          <ul class="main_navigation_list">
+            <!--РАЗОБРАТЬСЯ СО СТРЕЛОЧКОЙ-->
+            <li class="main_nav_list">
+              <a class="sitemap__link" href="#">Главная</a>
+            </li>
+            <li>
+              <img src="../images/arrow__right.svg" alt="arrow" />
+            </li>
+            <li class="main_nav_list">
+              <a class="sitemap__link" href="#">Блог</a>
+            </li>
+          </ul>
+        </nav>
+        <h1 class="main_first_title">Блог</h1>
+        <div class="articles_filter">
+          <div class="filter__container">
+            <ul class="filter__list">
+              <li class="filter__items">
+                <img src="../images/smile.jpg" alt="" class="filter__image" />
+                <span class="filter__name_category">Все</span>
+              </li>
+              <li class="filter__items">
+                <span class="filter__name_category"
+                  >Самооценка и самопринятие</span
+                >
+              </li>
+              <li class="filter__items">
+                <img src="../images/Unicorn.svg" alt="" class="filter__image" />
+                <span class="filter__name_category">Self</span>
+              </li>
+              <li class="filter__items">
+                <span class="filter__name_category">Чувства и эмоции</span>
+              </li>
+              <li class="filter__items">
+                <span class="filter__name_category">Тревога</span>
+              </li>
+              <li class="filter__items">
+                <span class="filter__name_category">Упражнения</span>
+              </li>
+              <li class="filter__items">
+                <span class="filter__name_category">Психология питания</span>
+              </li>
+              <li class="filter__items">
+                <span class="filter__name_category">Насилие</span>
+              </li>
+              <li class="filter__items">
+                <span class="filter__name_category">Личное здоровье</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <section class="articles_section">
+          <div class="article__first_card one">
+            <div class="article__image_large first">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <img
+                    class="img__smile"
+                    src="../images/smile.jpg"
+                    alt="icon"
+                  />
+                  <p class="card__category_link">Самооценка и самопринятие</p>
+                </li>
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+                  <p class="card__category_link">Self</p>
+                </li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                  Эмоциональное выгорание – стадии и симптомы, методы
+                  восстановления и профилактики
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+          <div class="article__first_card two">
+            <div class="article__image_large second">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+
+                  <p class="card__category_link">Self</p>
+                </li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                  Как не утонуть в тревоге и управлять своими страхами
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+          <div class="article__first_card tree">
+            <div class="article__image_large third">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <p class="card__category_link">Самооценка и самопринятие</p>
+                </li>
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+                  <p class="card__category_link">Self</p>
+                </li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                  Эмоциональное выгорание – стадии и симптомы, методы
+                  восстановления и профилактики
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+          <div class="article__first_card four">
+            <div class="article__image_large fourth">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+                  <p class="card__category_link">Self</p>
+                </li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                  Как не утонуть в тревоге и управлять своими страхами
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="article__first_card five">
+            <div class="article__image_large fifth">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+                  <p class="card__category_link">Self</p>
+                </li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                  Как управлять своими эмоциями: 8 шагов
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+          <div class="article__first_card six">
+            <div class="article__image_large sixth">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+                  <p class="card__category_link">Self</p>
+                </li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                  Эмоциональное выгорание – стадии и симптомы, методы
+                  восстановления и профилактики
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+          <div class="article__first_card seven">
+            <div class="article__image_large seventh">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+                  <p class="card__category_link">Self</p>
+                </li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                    Как не утонуть в тревоге  и управлять своими страхами
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+          <div class="article__first_card eight">
+            <div class="article__image_large second">
+              <ul class="card__category_block">
+                <li class="card__category_list">
+                  <img
+                    class="img__unicorn"
+                    src="../images/Unicorn.svg"
+                    alt="icon__unicorn"
+                  />
+                  <p class="card__category_link">Self</p>
+                </li>
+                <li></li>
+              </ul>
+            </div>
+            <div class="article__text_wrapper">
+              <div class="article__text_top">
+                <p class="article-first_title">
+                  Как управлять своими эмоциями: 8 шагов
+                </p>
+                <p class="article-first_author">Автор: Лиза Файнтух</p>
+                <p class="article-first_description">
+                  Изначально термин «эмоциональное профессиональной сфере и
+                  относился...
+                </p>
+              </div>
+              <div class="article__text_bottom">
+                <p class="article-first_date">21.08.2021</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="main_button">
+          <button class="main_btn">Eщё</button>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer_container">
+          <div class="footer_first_block">
+              <div class="nav__wrapper">
+                  <div class="footer_first_nav">
+                      <nav class="footer_navigation">
+                          <ul class="footer_menu_first">
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">О нас</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Тарифы</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Для бизнеса</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Психологам</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">FAQ</a>
+                              </li>
+                          </ul>
+                          <ul class="footer_menu_second">
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Блог</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Вебинары</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Подкаст</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Сертификат</a>
+                              </li>
+                              <li class="footer_menu_items">
+                                  <a class="footer_navigation_item" href="+">Контакты</a>
+                              </li>
+                          </ul>
+                      </nav>
+                  </div>
+                  <div class="footer_container_second">
+                      <!--CHANGE THE CLASS-->
+                      <div class="footer_container_second_title">
+                          <span class="footer_title">Одно письмо в неделю со свежими новостями и акциями</span>
+                      </div>
+                      <div class="footer_input_button">
+                          <input class="footer_input" placeholder="Ваш e-mail"/>
+                          <button class="footer_button"></button>
+                      </div>
+                      <span class="footer_text_button">Подписываясь, я соглашаюсь на обработку персональных данных в
+                          соответствии с ФЗ РФ № 152-ФЗ «О персональных данных», а также с
+                          Политикой конфиденциальности</span>
+                  </div>
+              </div>
+              <div class="subscribe">
+                  <div class="subscribe_img">
+                      <img class="footer_SK_logo" src="../images/Group.png" alt="Sk logo" />
+                      <img class="footer_SK_logo_two" src="../images/participant.png" alt="participant" />
+                  </div>
+                  <div class="subscribe_icons">
+                      <a href="+"><img src="../images/Vk.svg" alt="Vk logo" /></a>
+                      <a href="+"><img src="../images/Teleg.svg" alt="Telegram logo" /></a>
+                      <a href="+"><img src="../images/twit.svg" alt="twitter logo" /></a>
+                      <a href="+"> <img src="../images/dzen.svg" alt="last item" /></a>
+                  </div>
+                  <!--ADD PARTICIPANT-->
+
+                  <!--ADD CLASS-->
+              </div>
+          </div>
+          <div class="create-line">
+          </div>
+          <div class="footer_second_block">
+              <div class="footer_copyrights">
+                  <span class="footer_copyrights_years year">©Youtalk, 2018 – 2022</span>
+                  <span class="footer_copyrights_documents documents">Юридические документы</span>
+                  <span class="footer_copyrights_payment payment">Способы оплаты</span>
+              </div>
+          </div>
+      </div>
+  </footer>
+  </body>
+</html>
